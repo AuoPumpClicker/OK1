@@ -1,0 +1,9 @@
+{
+    "name": "mcproxy",
+    "version": "1.0.0",
+    "dependencies": {
+        "minecraft-packets": "^1.9.0",
+        "minecraft-protocol": "^1.8.0",
+        "prismarine-proxy": "^1.2.0"
+    }
+}

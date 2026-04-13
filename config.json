@@ -1,0 +1,8 @@
+{
+    "listenPort": 25565,
+    "serverHost": "fancraft.eu",
+    "serverPort": 25565,
+    "version": "1.9.4",
+    "onlineMode": true,
+    "auth": "microsoft"
+}
